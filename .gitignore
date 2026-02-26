@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual env
+.venv/
+venv/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Streamlit cache
+.streamlit/secrets.toml
+
+# Logs / outputs
+*.log
+reports/
